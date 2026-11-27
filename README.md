@@ -157,8 +157,8 @@ Nesta seção serão apresentados registros reais da execução da automação.
 
 ## 6. Melhorias Futuras (Roadmap)
 
-- **Persistência de dados:** implementar um banco de dados para armazenar histórico de preços e alertas disparados.
-- **Interface web:** desenvolver um painel para cadastrar ativos, configurar preços-alvo e acompanhar os alertas.
+- **Persistência de dados:** implementar um banco de dados para armazenar histórico de preços, alertas disparados, compras e vendas.
+- **Interface amigável:** desenvolver um painel para cadastrar ativos, configurar preços-alvo e acompanhar os alertas em uma tela amigável.
 - **Confiabilidade e monitoramento:** implementar logs estruturados, tratamento específico de falhas e mecanismos de recuperação das integrações externas.
 
 ---
